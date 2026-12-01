@@ -8,12 +8,12 @@
  * directUrl 为 CDN 直链（主下载通道）；分片（public/downloads/）为备用下载通道。
  */
 export const windowsInstaller = {
-  file: 'MultiGitGui-Setup-3.8.17.exe',
-  size: 88784384,
+  file: 'MultiGitGui-Setup-3.8.20.exe',
+  size: 88935424,
   parts: 5,
   chunkSize: 20971520,
-  sha256: '7a3ef94a07e5ce051402bd2394d37a4a9bf8aa46894e69a278fc3f78bc50d45f',
-  directUrl: 'https://multigit.shenxw.cn/MultiGitGui-Setup-3.8.17.exe',
+  sha256: '05b14d27abc9370b53eb915e936325d466bfb5d06563b670b6bdb8e604016b61',
+  directUrl: 'https://multigit.shenxw.cn/MultiGitGui-Setup-3.8.20.exe',
 } as const;
 
 export function installerVersion(): string {
