@@ -2,13 +2,5 @@
   "version": "3.8.20",
   "publishedAt": "2026-12-01",
   "changelogUrl": "/api/changelog/3.8.20.md",
-  "installer": {
-    "version": "3.8.20",
-    "file": "MultiGitGui-Setup-3.8.20.exe",
-    "size": 88935424,
-    "parts": 5,
-    "chunkSize": 20971520,
-    "sha256": "05b14d27abc9370b53eb915e936325d466bfb5d06563b670b6bdb8e604016b61",
-    "directUrl": "https://multigit.shenxw.cn/MultiGitGui-Setup-3.8.20.exe"
-  }
+  "installer": null
 }

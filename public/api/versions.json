@@ -1,6 +1,11 @@
 {
-  "latest": "3.8.20",
+  "latest": "3.9.0",
   "versions": [
+    {
+      "version": "3.9.0",
+      "publishedAt": "2026-12-02",
+      "changelogUrl": "/api/changelog/3.9.0.md"
+    },
     {
       "version": "3.8.20",
       "publishedAt": "2026-12-01",

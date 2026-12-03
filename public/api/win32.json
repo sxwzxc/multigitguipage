@@ -1,10 +1,10 @@
 {
   "platform": "win32",
-  "version": "3.8.20",
-  "publishedAt": "2026-12-01T02:18:23Z",
-  "file": "MultiGitGui-Setup-3.8.20.exe",
-  "size": 88935424,
-  "sha256": "05b14d27abc9370b53eb915e936325d466bfb5d06563b670b6bdb8e604016b61",
-  "directUrl": "https://multigit.shenxw.cn/MultiGitGui-Setup-3.8.20.exe",
-  "changelogUrl": "/api/changelog/3.8.20.md"
+  "version": "3.9.0",
+  "publishedAt": "2026-12-02T11:43:35Z",
+  "file": "MultiGitGui-Setup-3.9.0.exe",
+  "size": 88945664,
+  "sha256": "82da7724ea0601ea26d121e6dd562b8a76bf5ade226ed8743a4efbf88b7297ad",
+  "directUrl": "https://multigit.shenxw.cn/MultiGitGui-Setup-3.9.0.exe",
+  "changelogUrl": "/api/changelog/3.9.0.md"
 }

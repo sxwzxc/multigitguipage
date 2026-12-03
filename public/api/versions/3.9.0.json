@@ -1,0 +1,14 @@
+{
+  "version": "3.9.0",
+  "publishedAt": "2026-12-02",
+  "changelogUrl": "/api/changelog/3.9.0.md",
+  "installer": {
+    "version": "3.9.0",
+    "file": "MultiGitGui-Setup-3.9.0.exe",
+    "size": 88945664,
+    "parts": 5,
+    "chunkSize": 20971520,
+    "sha256": "82da7724ea0601ea26d121e6dd562b8a76bf5ade226ed8743a4efbf88b7297ad",
+    "directUrl": "https://multigit.shenxw.cn/MultiGitGui-Setup-3.9.0.exe"
+  }
+}
